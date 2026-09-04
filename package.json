@@ -1,5 +1,5 @@
 {
-  "name": "be-real-clone",
+  "name": "bereal-clone",
   "main": "expo-router/entry",
   "version": "1.0.0",
   "dependencies": {
