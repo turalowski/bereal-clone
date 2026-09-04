@@ -3,4 +3,5 @@
 3. Learn details about how folder based routing works with Expo
 4. expo-router/ui vs expo-router/unstable-native-tabs
 5. Different routes -> default page, folder with paranthesis, square brackets, + sign.
-6. 
+6. Icon library --  import { Ionicons } from "@react-native-vector-icons/ionicons";
+
